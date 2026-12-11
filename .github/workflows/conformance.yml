@@ -21,8 +21,9 @@ jobs:
         with:
           go-version: '1.22.x'
           cache: false
-      - run: node --test tests/js.test.js
+      - run: node --test tests/*.test.js
       - run: python tests/test_python.py
+      - run: python tests/test_reversible.py
       - run: python tools/check_mapping.py
       - run: cargo test --manifest-path sdk/rust/Cargo.toml
       - run: go test -mod=mod ./...

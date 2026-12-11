@@ -1,0 +1,3 @@
+import {test} from "node:test";import assert from "node:assert/strict";import {readFileSync} from "node:fs";import {encode,decode,fold,pack,unpack} from "../sdk/js/reversible.js";
+const g=JSON.parse(readFileSync(new URL("../spec/reversible-gold.json",import.meta.url),"utf8"));
+test("LONG-REV GOLD",async()=>{for(const v of g.vectors){assert.deepEqual(encode(v.input),v.packet);assert.equal(decode(v.packet),v.expected);assert.equal(fold(v.input),v.packet.folded);assert.equal(await unpack(await pack(v.input)),v.expected);}for(const p of g.malformed)assert.throws(()=>decode(p));const p=await pack("má");await assert.rejects(()=>unpack({...p,patches:[]}));});

@@ -4,6 +4,12 @@ Thư viện mở chuyển chữ Việt có dấu thành không dấu. Một đ�
 
 **NFC → ánh xạ 134 ký tự → kết quả**. Không AI, không API, không từ điển, không thay đổi chữ hoa/thường. Đây là chuẩn kỹ thuật của dự án, không phải tiêu chuẩn quốc tế hay tuyên bố phát minh Unicode.
 
+## Demo v1.1 — hai chiều
+- Có dấu → không dấu: LONG-VN-FOLD 1.0, giữ nguyên hợp đồng.
+- Không dấu → có dấu: LONG-RESTORE, Underthesea Bigram/Viterbi chạy cục bộ, chỉ suy luận, không bảo đảm đúng nguyên bản.
+- LONG-REV-1: mã hóa/giải mã JSON có sidecar và SHA-256; phục hồi NFC chính xác, không khôi phục từng byte trước NFC.
+- JS: `sdk/js/reversible.js`; Python: `longfold.reversible`; bộ phục hồi trình duyệt: `sdk/restore/adapter.js`.
+
 ## Demo
 Mở [trang demo](https://xulytiengviet.github.io/thuattoanlong/) khi GitHub Pages được bật (main / root), hoặc chạy `python -m http.server 8000` tại thư mục gốc rồi mở http://localhost:8000.
 
@@ -34,4 +40,4 @@ Tìm kiếm không dấu, lập chỉ mục, đối sánh tên, bộ gõ, ETL, N
 `python tools/check_mapping.py`
 Bộ GOLD gồm 280 vector. Xem [đặc tả](SPEC.md), [hướng dẫn SDK](sdk/README.md), [ứng dụng](examples/README.md).
 ## License
-MIT (mã nguồn triển khai). Unicode là chuẩn của Unicode Consortium.
+MIT (LONG-VN-FOLD). Các mô-đun kế thừa LONG-REV và Underthesea theo Apache-2.0; xem `sdk/restore/LICENSE`, `sdk/restore/SOURCES.md` và các notice. Unicode là chuẩn của Unicode Consortium.

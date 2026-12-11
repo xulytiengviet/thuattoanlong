@@ -1,0 +1,1 @@
+LONG-REV module by Long Ngo, 2026, inherited from chukhongdau (Apache-2.0); LONG-VN-FOLD core MIT. See https://github.com/xulytiengviet/chukhongdau/tree/77e2ee5ea854ddf8f4e709155d73ea5aa10907c7 and sdk/restore/LICENSE in the repository.
