@@ -1,4 +1,4 @@
-// Long Ngo, 2026. Apache-2.0. Mapping from LONG-VN-FOLD (MIT, see notice).
+// Long Ngo, 2026. Apache-2.0. Mapping from LONG-VN-FOLD (MIT, see REVERSIBLE-NOTICE.txt).
 import {fold} from "./index.js";
 const groups=["aàáạảãâầấậẩẫăằắặẳẵ","eèéẹẻẽêềếệểễ","iìíịỉĩ","oòóọỏõôồốộổỗơờớợởỡ","uùúụủũưừứựửữ","yỳýỵỷỹ","dđ","AÀÁẠẢÃÂẦẤẬẨẪĂẰẮẶẲẴ","EÈÉẸẺẼÊỀẾỆỂỄ","IÌÍỊỈĨ","OÒÓỌỎÕÔỒỐỘỔỖƠỜỚỢỞỠ","UÙÚỤỦŨƯỪỨỰỬỮ","YỲÝỴỶỸ","DĐ"];
 const mapping=new Map(groups.flatMap(g=>Array.from(g.slice(1),c=>[c,g[0]])));

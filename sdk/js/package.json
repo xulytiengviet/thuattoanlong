@@ -1,6 +1,6 @@
 {
   "name": "long-vn-fold",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "type": "module",
   "main": "index.js",
   "types": "index.d.ts",
@@ -12,6 +12,15 @@
     "./reversible": {
       "types": "./reversible.d.ts",
       "default": "./reversible.js"
+    },
+    "./restore": {
+      "types": "./restore/index.d.ts",
+      "node": "./restore/node.js",
+      "default": "./restore/browser.js"
+    },
+    "./restore/browser": {
+      "types": "./restore/index.d.ts",
+      "default": "./restore/browser.js"
     }
   },
   "license": "MIT AND Apache-2.0",
@@ -22,6 +31,22 @@
     "reversible.js",
     "reversible.d.ts",
     "REVERSIBLE-NOTICE.txt",
-    "APACHE-LICENSE.txt"
-  ]
+    "APACHE-LICENSE.txt",
+    "restore",
+    "bin",
+    "README.md"
+  ],
+  "description": "Vietnamese folding, contextual restoration and reversible encoding",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "longfold": "./bin/longfold.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xulytiengviet/thuattoanlong.git",
+    "directory": "sdk/js"
+  },
+  "homepage": "https://xulytiengviet.github.io/thuattoanlong/"
 }

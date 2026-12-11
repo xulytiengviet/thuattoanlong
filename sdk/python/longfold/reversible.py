@@ -1,5 +1,5 @@
 """LONG-REV-1 portable Python SDK, Long Ngo, Apache-2.0.
-Mapping from LONG-VN-FOLD (MIT), see site/reversible/LONGFOLD-LICENSE.txt.
+Mapping from LONG-VN-FOLD (MIT), see LICENSE and APACHE-LICENSE.txt.
 """
 import hashlib
 import unicodedata

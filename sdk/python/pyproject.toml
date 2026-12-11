@@ -3,8 +3,16 @@ requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 [project]
 name = "long-vn-fold"
-version = "1.1.0"
-description = "Vietnamese Unicode folding"
+version = "1.2.0"
+description = "Vietnamese folding, restoration and reversible encoding"
+readme = "README.md"
 requires-python = ">=3.9"
 license = "MIT AND Apache-2.0"
 license-files = ["LICENSE", "APACHE-LICENSE.txt"]
+
+[project.scripts]
+longfold = "longfold.__main__:main"
+[project.urls]
+Repository = "https://github.com/xulytiengviet/thuattoanlong"
+[tool.setuptools.package-data]
+longfold = ["py.typed", "models/*.gz", "models/*.md", "models/LICENSE", "models/vendor/*.txt"]
