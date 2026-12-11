@@ -1,0 +1,51 @@
+name: LONG-VN-FOLD conformance
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  gold:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.22.x'
+          cache: false
+      - run: node --test tests/js.test.js
+      - run: python tests/test_python.py
+      - run: python tools/check_mapping.py
+      - run: cargo test --manifest-path sdk/rust/Cargo.toml
+      - run: go test -mod=mod ./...
+        working-directory: sdk/go
+  adapters:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - run: dotnet build sdk/csharp
+      - run: javac -encoding UTF-8 sdk/java/LongFold.java
+      - run: cargo build --release --manifest-path sdk/rust/Cargo.toml
+      - run: |
+          cc -I sdk/c sdk/c/example.c -L sdk/rust/target/release -llongfold -o /tmp/longfold-example
+          test "$(LD_LIBRARY_PATH=sdk/rust/target/release /tmp/longfold-example)" = "Tieng Viet"
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y php-cli php-intl ruby
+          php -r 'require "sdk/php/longfold.php"; if (long_fold("Đất nước") !== "Dat nuoc") exit(1);'
+          ruby -r ./sdk/ruby/longfold.rb -e 'abort unless LongFold.fold("Đất nước") == "Dat nuoc"'
