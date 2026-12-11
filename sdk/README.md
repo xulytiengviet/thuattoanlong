@@ -1,3 +1,7 @@
+# Developer SDK v1.2.0
+
+See [Developer API](../docs/sdk.md) for installation, three operation contracts, CLI, lifecycle and examples. Node/Python packages bundle contextual model. Other language ports implement fold only.
+
 # SDK integration
 All ports implement SPEC.md. Source packages are not yet registered. JS: Node 18+ or modern browser, Python 3.9+, Rust edition 2021, .NET 8, Java 11+, Kotlin/JVM, Go 1.22+, PHP 8 + intl, Ruby 3, R + stringi, Swift 5.9+. R strings cannot contain embedded NUL; Swift String may repair invalid input before fold; those adapter limitations are outside the core scalar contract. Runtime Unicode versions may differ. For other languages use the C ABI or port the JSON mapping and NFC. 
 ## Native C/C++

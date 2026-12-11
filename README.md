@@ -1,4 +1,4 @@
-# Thuật toán Long — LONG-VN-FOLD v1.0.0
+# Thuật toán Long — Developer SDK v1.2.0
 
 Thư viện mở chuyển chữ Việt có dấu thành không dấu. Một đặc tả, một bảng ánh xạ, nhiều SDK. Dự án: Long Ngo.
 
@@ -13,7 +13,11 @@ Thư viện mở chuyển chữ Việt có dấu thành không dấu. Một đ�
 ## Demo
 Mở [trang demo](https://xulytiengviet.github.io/thuattoanlong/) khi GitHub Pages được bật (main / root), hoặc chạy `python -m http.server 8000` tại thư mục gốc rồi mở http://localhost:8000.
 
-## SDK
+## SDK v1.2
+[Hướng dẫn Dev / Developer API](docs/sdk.md) · [npm](sdk/js/README.md) · [Python](sdk/python/README.md).
+
+Node 22+ và Python 3.9+ hỗ trợ fold, restore, pack/unpack, CLI và mô hình cục bộ đóng gói. Các port còn lại hỗ trợ fold. Thuật toán LONG-VN-FOLD 1.0.0 và LONG-REV-1 không đổi.
+
 | Ngôn ngữ | Đường dẫn | Cách dùng |
 |---|---|---|
 | JavaScript / TypeScript | sdk/js | import { fold } from './sdk/js/index.js' |
