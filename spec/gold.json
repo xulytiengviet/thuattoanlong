@@ -1,0 +1,1126 @@
+{
+  "algorithm": "LONG-VN-FOLD",
+  "version": "1.0.0",
+  "vectors": [
+    {
+      "input": "à",
+      "expected": "a"
+    },
+    {
+      "input": "à",
+      "expected": "a"
+    },
+    {
+      "input": "á",
+      "expected": "a"
+    },
+    {
+      "input": "á",
+      "expected": "a"
+    },
+    {
+      "input": "ạ",
+      "expected": "a"
+    },
+    {
+      "input": "ạ",
+      "expected": "a"
+    },
+    {
+      "input": "ả",
+      "expected": "a"
+    },
+    {
+      "input": "ả",
+      "expected": "a"
+    },
+    {
+      "input": "ã",
+      "expected": "a"
+    },
+    {
+      "input": "ã",
+      "expected": "a"
+    },
+    {
+      "input": "â",
+      "expected": "a"
+    },
+    {
+      "input": "â",
+      "expected": "a"
+    },
+    {
+      "input": "ầ",
+      "expected": "a"
+    },
+    {
+      "input": "ầ",
+      "expected": "a"
+    },
+    {
+      "input": "ấ",
+      "expected": "a"
+    },
+    {
+      "input": "ấ",
+      "expected": "a"
+    },
+    {
+      "input": "ậ",
+      "expected": "a"
+    },
+    {
+      "input": "ậ",
+      "expected": "a"
+    },
+    {
+      "input": "ẩ",
+      "expected": "a"
+    },
+    {
+      "input": "ẩ",
+      "expected": "a"
+    },
+    {
+      "input": "ẫ",
+      "expected": "a"
+    },
+    {
+      "input": "ẫ",
+      "expected": "a"
+    },
+    {
+      "input": "ă",
+      "expected": "a"
+    },
+    {
+      "input": "ă",
+      "expected": "a"
+    },
+    {
+      "input": "ằ",
+      "expected": "a"
+    },
+    {
+      "input": "ằ",
+      "expected": "a"
+    },
+    {
+      "input": "ắ",
+      "expected": "a"
+    },
+    {
+      "input": "ắ",
+      "expected": "a"
+    },
+    {
+      "input": "ặ",
+      "expected": "a"
+    },
+    {
+      "input": "ặ",
+      "expected": "a"
+    },
+    {
+      "input": "ẳ",
+      "expected": "a"
+    },
+    {
+      "input": "ẳ",
+      "expected": "a"
+    },
+    {
+      "input": "ẵ",
+      "expected": "a"
+    },
+    {
+      "input": "ẵ",
+      "expected": "a"
+    },
+    {
+      "input": "è",
+      "expected": "e"
+    },
+    {
+      "input": "è",
+      "expected": "e"
+    },
+    {
+      "input": "é",
+      "expected": "e"
+    },
+    {
+      "input": "é",
+      "expected": "e"
+    },
+    {
+      "input": "ẹ",
+      "expected": "e"
+    },
+    {
+      "input": "ẹ",
+      "expected": "e"
+    },
+    {
+      "input": "ẻ",
+      "expected": "e"
+    },
+    {
+      "input": "ẻ",
+      "expected": "e"
+    },
+    {
+      "input": "ẽ",
+      "expected": "e"
+    },
+    {
+      "input": "ẽ",
+      "expected": "e"
+    },
+    {
+      "input": "ê",
+      "expected": "e"
+    },
+    {
+      "input": "ê",
+      "expected": "e"
+    },
+    {
+      "input": "ề",
+      "expected": "e"
+    },
+    {
+      "input": "ề",
+      "expected": "e"
+    },
+    {
+      "input": "ế",
+      "expected": "e"
+    },
+    {
+      "input": "ế",
+      "expected": "e"
+    },
+    {
+      "input": "ệ",
+      "expected": "e"
+    },
+    {
+      "input": "ệ",
+      "expected": "e"
+    },
+    {
+      "input": "ể",
+      "expected": "e"
+    },
+    {
+      "input": "ể",
+      "expected": "e"
+    },
+    {
+      "input": "ễ",
+      "expected": "e"
+    },
+    {
+      "input": "ễ",
+      "expected": "e"
+    },
+    {
+      "input": "ì",
+      "expected": "i"
+    },
+    {
+      "input": "ì",
+      "expected": "i"
+    },
+    {
+      "input": "í",
+      "expected": "i"
+    },
+    {
+      "input": "í",
+      "expected": "i"
+    },
+    {
+      "input": "ị",
+      "expected": "i"
+    },
+    {
+      "input": "ị",
+      "expected": "i"
+    },
+    {
+      "input": "ỉ",
+      "expected": "i"
+    },
+    {
+      "input": "ỉ",
+      "expected": "i"
+    },
+    {
+      "input": "ĩ",
+      "expected": "i"
+    },
+    {
+      "input": "ĩ",
+      "expected": "i"
+    },
+    {
+      "input": "ò",
+      "expected": "o"
+    },
+    {
+      "input": "ò",
+      "expected": "o"
+    },
+    {
+      "input": "ó",
+      "expected": "o"
+    },
+    {
+      "input": "ó",
+      "expected": "o"
+    },
+    {
+      "input": "ọ",
+      "expected": "o"
+    },
+    {
+      "input": "ọ",
+      "expected": "o"
+    },
+    {
+      "input": "ỏ",
+      "expected": "o"
+    },
+    {
+      "input": "ỏ",
+      "expected": "o"
+    },
+    {
+      "input": "õ",
+      "expected": "o"
+    },
+    {
+      "input": "õ",
+      "expected": "o"
+    },
+    {
+      "input": "ô",
+      "expected": "o"
+    },
+    {
+      "input": "ô",
+      "expected": "o"
+    },
+    {
+      "input": "ồ",
+      "expected": "o"
+    },
+    {
+      "input": "ồ",
+      "expected": "o"
+    },
+    {
+      "input": "ố",
+      "expected": "o"
+    },
+    {
+      "input": "ố",
+      "expected": "o"
+    },
+    {
+      "input": "ộ",
+      "expected": "o"
+    },
+    {
+      "input": "ộ",
+      "expected": "o"
+    },
+    {
+      "input": "ổ",
+      "expected": "o"
+    },
+    {
+      "input": "ổ",
+      "expected": "o"
+    },
+    {
+      "input": "ỗ",
+      "expected": "o"
+    },
+    {
+      "input": "ỗ",
+      "expected": "o"
+    },
+    {
+      "input": "ơ",
+      "expected": "o"
+    },
+    {
+      "input": "ơ",
+      "expected": "o"
+    },
+    {
+      "input": "ờ",
+      "expected": "o"
+    },
+    {
+      "input": "ờ",
+      "expected": "o"
+    },
+    {
+      "input": "ớ",
+      "expected": "o"
+    },
+    {
+      "input": "ớ",
+      "expected": "o"
+    },
+    {
+      "input": "ợ",
+      "expected": "o"
+    },
+    {
+      "input": "ợ",
+      "expected": "o"
+    },
+    {
+      "input": "ở",
+      "expected": "o"
+    },
+    {
+      "input": "ở",
+      "expected": "o"
+    },
+    {
+      "input": "ỡ",
+      "expected": "o"
+    },
+    {
+      "input": "ỡ",
+      "expected": "o"
+    },
+    {
+      "input": "ù",
+      "expected": "u"
+    },
+    {
+      "input": "ù",
+      "expected": "u"
+    },
+    {
+      "input": "ú",
+      "expected": "u"
+    },
+    {
+      "input": "ú",
+      "expected": "u"
+    },
+    {
+      "input": "ụ",
+      "expected": "u"
+    },
+    {
+      "input": "ụ",
+      "expected": "u"
+    },
+    {
+      "input": "ủ",
+      "expected": "u"
+    },
+    {
+      "input": "ủ",
+      "expected": "u"
+    },
+    {
+      "input": "ũ",
+      "expected": "u"
+    },
+    {
+      "input": "ũ",
+      "expected": "u"
+    },
+    {
+      "input": "ư",
+      "expected": "u"
+    },
+    {
+      "input": "ư",
+      "expected": "u"
+    },
+    {
+      "input": "ừ",
+      "expected": "u"
+    },
+    {
+      "input": "ừ",
+      "expected": "u"
+    },
+    {
+      "input": "ứ",
+      "expected": "u"
+    },
+    {
+      "input": "ứ",
+      "expected": "u"
+    },
+    {
+      "input": "ự",
+      "expected": "u"
+    },
+    {
+      "input": "ự",
+      "expected": "u"
+    },
+    {
+      "input": "ử",
+      "expected": "u"
+    },
+    {
+      "input": "ử",
+      "expected": "u"
+    },
+    {
+      "input": "ữ",
+      "expected": "u"
+    },
+    {
+      "input": "ữ",
+      "expected": "u"
+    },
+    {
+      "input": "ỳ",
+      "expected": "y"
+    },
+    {
+      "input": "ỳ",
+      "expected": "y"
+    },
+    {
+      "input": "ý",
+      "expected": "y"
+    },
+    {
+      "input": "ý",
+      "expected": "y"
+    },
+    {
+      "input": "ỵ",
+      "expected": "y"
+    },
+    {
+      "input": "ỵ",
+      "expected": "y"
+    },
+    {
+      "input": "ỷ",
+      "expected": "y"
+    },
+    {
+      "input": "ỷ",
+      "expected": "y"
+    },
+    {
+      "input": "ỹ",
+      "expected": "y"
+    },
+    {
+      "input": "ỹ",
+      "expected": "y"
+    },
+    {
+      "input": "đ",
+      "expected": "d"
+    },
+    {
+      "input": "đ",
+      "expected": "d"
+    },
+    {
+      "input": "À",
+      "expected": "A"
+    },
+    {
+      "input": "À",
+      "expected": "A"
+    },
+    {
+      "input": "Á",
+      "expected": "A"
+    },
+    {
+      "input": "Á",
+      "expected": "A"
+    },
+    {
+      "input": "Ạ",
+      "expected": "A"
+    },
+    {
+      "input": "Ạ",
+      "expected": "A"
+    },
+    {
+      "input": "Ả",
+      "expected": "A"
+    },
+    {
+      "input": "Ả",
+      "expected": "A"
+    },
+    {
+      "input": "Ã",
+      "expected": "A"
+    },
+    {
+      "input": "Ã",
+      "expected": "A"
+    },
+    {
+      "input": "Â",
+      "expected": "A"
+    },
+    {
+      "input": "Â",
+      "expected": "A"
+    },
+    {
+      "input": "Ầ",
+      "expected": "A"
+    },
+    {
+      "input": "Ầ",
+      "expected": "A"
+    },
+    {
+      "input": "Ấ",
+      "expected": "A"
+    },
+    {
+      "input": "Ấ",
+      "expected": "A"
+    },
+    {
+      "input": "Ậ",
+      "expected": "A"
+    },
+    {
+      "input": "Ậ",
+      "expected": "A"
+    },
+    {
+      "input": "Ẩ",
+      "expected": "A"
+    },
+    {
+      "input": "Ẩ",
+      "expected": "A"
+    },
+    {
+      "input": "Ẫ",
+      "expected": "A"
+    },
+    {
+      "input": "Ẫ",
+      "expected": "A"
+    },
+    {
+      "input": "Ă",
+      "expected": "A"
+    },
+    {
+      "input": "Ă",
+      "expected": "A"
+    },
+    {
+      "input": "Ằ",
+      "expected": "A"
+    },
+    {
+      "input": "Ằ",
+      "expected": "A"
+    },
+    {
+      "input": "Ắ",
+      "expected": "A"
+    },
+    {
+      "input": "Ắ",
+      "expected": "A"
+    },
+    {
+      "input": "Ặ",
+      "expected": "A"
+    },
+    {
+      "input": "Ặ",
+      "expected": "A"
+    },
+    {
+      "input": "Ẳ",
+      "expected": "A"
+    },
+    {
+      "input": "Ẳ",
+      "expected": "A"
+    },
+    {
+      "input": "Ẵ",
+      "expected": "A"
+    },
+    {
+      "input": "Ẵ",
+      "expected": "A"
+    },
+    {
+      "input": "È",
+      "expected": "E"
+    },
+    {
+      "input": "È",
+      "expected": "E"
+    },
+    {
+      "input": "É",
+      "expected": "E"
+    },
+    {
+      "input": "É",
+      "expected": "E"
+    },
+    {
+      "input": "Ẹ",
+      "expected": "E"
+    },
+    {
+      "input": "Ẹ",
+      "expected": "E"
+    },
+    {
+      "input": "Ẻ",
+      "expected": "E"
+    },
+    {
+      "input": "Ẻ",
+      "expected": "E"
+    },
+    {
+      "input": "Ẽ",
+      "expected": "E"
+    },
+    {
+      "input": "Ẽ",
+      "expected": "E"
+    },
+    {
+      "input": "Ê",
+      "expected": "E"
+    },
+    {
+      "input": "Ê",
+      "expected": "E"
+    },
+    {
+      "input": "Ề",
+      "expected": "E"
+    },
+    {
+      "input": "Ề",
+      "expected": "E"
+    },
+    {
+      "input": "Ế",
+      "expected": "E"
+    },
+    {
+      "input": "Ế",
+      "expected": "E"
+    },
+    {
+      "input": "Ệ",
+      "expected": "E"
+    },
+    {
+      "input": "Ệ",
+      "expected": "E"
+    },
+    {
+      "input": "Ể",
+      "expected": "E"
+    },
+    {
+      "input": "Ể",
+      "expected": "E"
+    },
+    {
+      "input": "Ễ",
+      "expected": "E"
+    },
+    {
+      "input": "Ễ",
+      "expected": "E"
+    },
+    {
+      "input": "Ì",
+      "expected": "I"
+    },
+    {
+      "input": "Ì",
+      "expected": "I"
+    },
+    {
+      "input": "Í",
+      "expected": "I"
+    },
+    {
+      "input": "Í",
+      "expected": "I"
+    },
+    {
+      "input": "Ị",
+      "expected": "I"
+    },
+    {
+      "input": "Ị",
+      "expected": "I"
+    },
+    {
+      "input": "Ỉ",
+      "expected": "I"
+    },
+    {
+      "input": "Ỉ",
+      "expected": "I"
+    },
+    {
+      "input": "Ĩ",
+      "expected": "I"
+    },
+    {
+      "input": "Ĩ",
+      "expected": "I"
+    },
+    {
+      "input": "Ò",
+      "expected": "O"
+    },
+    {
+      "input": "Ò",
+      "expected": "O"
+    },
+    {
+      "input": "Ó",
+      "expected": "O"
+    },
+    {
+      "input": "Ó",
+      "expected": "O"
+    },
+    {
+      "input": "Ọ",
+      "expected": "O"
+    },
+    {
+      "input": "Ọ",
+      "expected": "O"
+    },
+    {
+      "input": "Ỏ",
+      "expected": "O"
+    },
+    {
+      "input": "Ỏ",
+      "expected": "O"
+    },
+    {
+      "input": "Õ",
+      "expected": "O"
+    },
+    {
+      "input": "Õ",
+      "expected": "O"
+    },
+    {
+      "input": "Ô",
+      "expected": "O"
+    },
+    {
+      "input": "Ô",
+      "expected": "O"
+    },
+    {
+      "input": "Ồ",
+      "expected": "O"
+    },
+    {
+      "input": "Ồ",
+      "expected": "O"
+    },
+    {
+      "input": "Ố",
+      "expected": "O"
+    },
+    {
+      "input": "Ố",
+      "expected": "O"
+    },
+    {
+      "input": "Ộ",
+      "expected": "O"
+    },
+    {
+      "input": "Ộ",
+      "expected": "O"
+    },
+    {
+      "input": "Ổ",
+      "expected": "O"
+    },
+    {
+      "input": "Ổ",
+      "expected": "O"
+    },
+    {
+      "input": "Ỗ",
+      "expected": "O"
+    },
+    {
+      "input": "Ỗ",
+      "expected": "O"
+    },
+    {
+      "input": "Ơ",
+      "expected": "O"
+    },
+    {
+      "input": "Ơ",
+      "expected": "O"
+    },
+    {
+      "input": "Ờ",
+      "expected": "O"
+    },
+    {
+      "input": "Ờ",
+      "expected": "O"
+    },
+    {
+      "input": "Ớ",
+      "expected": "O"
+    },
+    {
+      "input": "Ớ",
+      "expected": "O"
+    },
+    {
+      "input": "Ợ",
+      "expected": "O"
+    },
+    {
+      "input": "Ợ",
+      "expected": "O"
+    },
+    {
+      "input": "Ở",
+      "expected": "O"
+    },
+    {
+      "input": "Ở",
+      "expected": "O"
+    },
+    {
+      "input": "Ỡ",
+      "expected": "O"
+    },
+    {
+      "input": "Ỡ",
+      "expected": "O"
+    },
+    {
+      "input": "Ù",
+      "expected": "U"
+    },
+    {
+      "input": "Ù",
+      "expected": "U"
+    },
+    {
+      "input": "Ú",
+      "expected": "U"
+    },
+    {
+      "input": "Ú",
+      "expected": "U"
+    },
+    {
+      "input": "Ụ",
+      "expected": "U"
+    },
+    {
+      "input": "Ụ",
+      "expected": "U"
+    },
+    {
+      "input": "Ủ",
+      "expected": "U"
+    },
+    {
+      "input": "Ủ",
+      "expected": "U"
+    },
+    {
+      "input": "Ũ",
+      "expected": "U"
+    },
+    {
+      "input": "Ũ",
+      "expected": "U"
+    },
+    {
+      "input": "Ư",
+      "expected": "U"
+    },
+    {
+      "input": "Ư",
+      "expected": "U"
+    },
+    {
+      "input": "Ừ",
+      "expected": "U"
+    },
+    {
+      "input": "Ừ",
+      "expected": "U"
+    },
+    {
+      "input": "Ứ",
+      "expected": "U"
+    },
+    {
+      "input": "Ứ",
+      "expected": "U"
+    },
+    {
+      "input": "Ự",
+      "expected": "U"
+    },
+    {
+      "input": "Ự",
+      "expected": "U"
+    },
+    {
+      "input": "Ử",
+      "expected": "U"
+    },
+    {
+      "input": "Ử",
+      "expected": "U"
+    },
+    {
+      "input": "Ữ",
+      "expected": "U"
+    },
+    {
+      "input": "Ữ",
+      "expected": "U"
+    },
+    {
+      "input": "Ỳ",
+      "expected": "Y"
+    },
+    {
+      "input": "Ỳ",
+      "expected": "Y"
+    },
+    {
+      "input": "Ý",
+      "expected": "Y"
+    },
+    {
+      "input": "Ý",
+      "expected": "Y"
+    },
+    {
+      "input": "Ỵ",
+      "expected": "Y"
+    },
+    {
+      "input": "Ỵ",
+      "expected": "Y"
+    },
+    {
+      "input": "Ỷ",
+      "expected": "Y"
+    },
+    {
+      "input": "Ỷ",
+      "expected": "Y"
+    },
+    {
+      "input": "Ỹ",
+      "expected": "Y"
+    },
+    {
+      "input": "Ỹ",
+      "expected": "Y"
+    },
+    {
+      "input": "Đ",
+      "expected": "D"
+    },
+    {
+      "input": "Đ",
+      "expected": "D"
+    },
+    {
+      "input": "Tôi yêu tiếng Việt.",
+      "expected": "Toi yeu tieng Viet."
+    },
+    {
+      "input": "ĐƯỜNG ĐẾN TRƯỜNG",
+      "expected": "DUONG DEN TRUONG"
+    },
+    {
+      "input": "",
+      "expected": ""
+    },
+    {
+      "input": "\u0000Đ\n\t😊 日本語",
+      "expected": "\u0000D\n\t😊 日本語"
+    },
+    {
+      "input": "Café, München, Ελληνικά",
+      "expected": "Cafe, München, Ελληνικά"
+    },
+    {
+      "input": "ắ",
+      "expected": "a"
+    },
+    {
+      "input": "ma má mà mả mã mạ",
+      "expected": "ma ma ma ma ma ma"
+    },
+    {
+      "input": "ASCII 123 !?",
+      "expected": "ASCII 123 !?"
+    },
+    {
+      "input": "ắ́",
+      "expected": "á"
+    },
+    {
+      "input": "́",
+      "expected": "́"
+    },
+    {
+      "input": "K",
+      "expected": "K"
+    },
+    {
+      "input": "Đất",
+      "expected": "Dat"
+    }
+  ]
+}

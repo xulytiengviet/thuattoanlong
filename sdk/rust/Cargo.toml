@@ -1,0 +1,12 @@
+[package]
+name = "long-vn-fold"
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+[lib]
+name = "longfold"
+crate-type = ["rlib","cdylib","staticlib"]
+[dependencies]
+unicode-normalization = "0.1"
+[dev-dependencies]
+serde_json = "1"
