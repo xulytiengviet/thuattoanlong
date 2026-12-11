@@ -17,7 +17,7 @@ Mở [trang demo](https://xulytiengviet.github.io/thuattoanlong/) khi GitHub Pag
 | C# | sdk/csharp | LongFold.Fold(text) |
 | Java | sdk/java | LongFold.fold(text) |
 | Kotlin | sdk/kotlin | fold(text) |
-| Go | sdk/go | go test ./... (trong sdk/go) |
+| Go | sdk/go | go test -mod=mod ./... (trong sdk/go) |
 | PHP | sdk/php | long_fold($text), ext-intl |
 | Ruby | sdk/ruby | LongFold.fold(text) |
 | R | sdk/r | long_fold(text), stringi |
@@ -25,6 +25,7 @@ Mở [trang demo](https://xulytiengviet.github.io/thuattoanlong/) khi GitHub Pag
 
 Chưa xuất bản lên registry. Các SDK có mã nguồn; cần xác nhận CI trên từng runtime trước khi dùng production.
 ## Ứng dụng
+Chạy CLI: `node examples/cli.mjs "Đất nước Việt Nam"`. Tìm kiếm không dấu: `node examples/search.mjs "dai hoc"`.
 Tìm kiếm không dấu, lập chỉ mục, đối sánh tên, bộ gõ, ETL, NLP và khóa tìm kiếm phụ cho CVNSS4.0. Luôn lưu bản gốc. Không dùng kết quả làm khóa định danh duy nhất hoặc dữ liệu đầu vào thay thế CVNSS4.0.
 ## Kiểm thử
 `node --test tests/js.test.js`
