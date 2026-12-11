@@ -4,6 +4,9 @@ Thư viện mở chuyển chữ Việt có dấu thành không dấu. Một đ�
 
 **NFC → ánh xạ 134 ký tự → kết quả**. Không AI, không API, không từ điển, không thay đổi chữ hoa/thường. Đây là chuẩn kỹ thuật của dự án, không phải tiêu chuẩn quốc tế hay tuyên bố phát minh Unicode.
 
+## Tổng quan nghiên cứu
+[Bài tổng thuật 2005–2025 và đóng góp LONG SDK 2026](docs/research-overview.md) · [Trang nghiên cứu](https://xulytiengviet.github.io/thuattoanlong/#tong-quan). Phân biệt tiền lệ học thuật, đóng góp tích hợp, chứng minh khả nghịch NFC và hướng nghiên cứu chưa triển khai.
+
 ## Demo v1.1 — hai chiều
 - Có dấu → không dấu: LONG-VN-FOLD 1.0, giữ nguyên hợp đồng.
 - Không dấu → có dấu: LONG-RESTORE, Underthesea Bigram/Viterbi chạy cục bộ, chỉ suy luận, không bảo đảm đúng nguyên bản.
