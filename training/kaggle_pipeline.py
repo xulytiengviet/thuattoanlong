@@ -181,7 +181,11 @@ def evaluate(a):
     test=list(islice(pairs(a.data/(a.split+".jsonl")),a.limit))
     if not test:raise ValueError("Empty evaluation")
     base=LongRestorer()
-    candidate=LongRestorer.from_model(a.model,sha256=a.sha256)
+    if a.backend=="neural":
+        from longfold.neural import NeuralRestorer
+        candidate=NeuralRestorer.from_model(a.model,sha256_expected=a.sha256,window=a.window,min_margin=a.margin)
+    else:
+        candidate=LongRestorer.from_model(a.model,sha256=a.sha256)
     def measure(name,engine):
         # Warm-up excluded from per-row latency.
         engine.restore(test[0]["input"])
@@ -194,7 +198,7 @@ def evaluate(a):
             viol+=fold(out)!=x;reject+=bool(result.get("rejected"))
         t.sort()
         return {"model":name,"sentences":len(test),"exact_match":correct/len(test),"cer":cer/max(chars,1),"whitespace_token_error_rate":ser/max(syll,1),"fold_violations":viol,"rejected":reject,"p50_ms":t[math.ceil(len(t)*.50)-1],"p95_ms":t[math.ceil(len(t)*.95)-1]}
-    b=measure("bundled-underthesea",base);c=measure("kaggle-experimental",candidate)
+    b=measure("bundled-underthesea",base);c=measure(a.backend+"-experimental",candidate)
     report={"split":a.split,"limit":a.limit,"sample":"first N in deterministic sorted order; not random or representative","data_sha256":digest(a.data/(a.split+".jsonl")),"candidate_sha256":digest(a.model),"candidate_bytes":a.model.stat().st_size,"baseline_bytes":956688,"python":sys.version.split()[0],"baseline":b,"candidate":c,"exact_match_delta":c["exact_match"]-b["exact_match"],"cer_delta":c["cer"]-b["cer"],"status":"measurement only; no automatic promotion"}
     write_json(a.report,report);print(json.dumps(report,indent=2))
 
@@ -204,6 +208,6 @@ def main():
     i=sub.add_parser("inspect");i.add_argument("root",type=Path);i.set_defaults(fn=inspect)
     q=sub.add_parser("prepare");q.add_argument("file",type=Path);q.add_argument("out",type=Path);q.add_argument("--target-col");q.add_argument("--source-col");q.add_argument("--version",type=int,required=True);q.add_argument("--license-note",required=True);q.add_argument("--max-chars",type=int,default=1024);q.set_defaults(fn=prepare)
     t=sub.add_parser("train");t.add_argument("data",type=Path);t.add_argument("out",type=Path);t.add_argument("--min-count",type=int,default=2);t.add_argument("--max-vocab",type=int,default=20000);t.add_argument("--min-bigram",type=int,default=2);t.add_argument("--max-bigrams",type=int,default=300000);t.set_defaults(fn=train)
-    e=sub.add_parser("evaluate");e.add_argument("data",type=Path);e.add_argument("model",type=Path);e.add_argument("--sha256",required=True);e.add_argument("--split",choices=["valid","test"],default="valid");e.add_argument("--limit",type=int,default=1000);e.add_argument("--report",type=Path,required=True);e.set_defaults(fn=evaluate)
+    e=sub.add_parser("evaluate");e.add_argument("data",type=Path);e.add_argument("model",type=Path);e.add_argument("--sha256",required=True);e.add_argument("--split",choices=["valid","test"],default="valid");e.add_argument("--limit",type=int,default=1000);e.add_argument("--report",type=Path,required=True);e.add_argument("--backend",choices=["bigram","neural"],default="bigram");e.add_argument("--window",type=int,default=128);e.add_argument("--margin",type=float,default=1.0);e.set_defaults(fn=evaluate)
     a=p.parse_args();a.fn(a)
 if __name__=="__main__":main()

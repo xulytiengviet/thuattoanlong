@@ -10,9 +10,12 @@ requires-python = ">=3.9"
 license = "MIT AND Apache-2.0"
 license-files = ["LICENSE", "APACHE-LICENSE.txt"]
 
+[project.optional-dependencies]
+neural = ["tensorflow==2.16.1; python_version >= '3.9' and python_version < '3.13'", "numpy<2"]
+
 [project.scripts]
 longfold = "longfold.__main__:main"
 [project.urls]
 Repository = "https://github.com/xulytiengviet/thuattoanlong"
 [tool.setuptools.package-data]
-longfold = ["py.typed", "models/*.gz", "models/*.md", "models/LICENSE", "models/vendor/*.txt"]
+longfold = ["py.typed", "neural/*.txt", "models/*.gz", "models/*.md", "models/LICENSE", "models/vendor/*.txt"]

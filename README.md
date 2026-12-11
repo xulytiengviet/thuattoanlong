@@ -43,6 +43,9 @@ Tìm kiếm không dấu, lập chỉ mục, đối sánh tên, bộ gõ, ETL, N
 ## Tối ưu mô hình với Kaggle
 [Pipeline huấn luyện và benchmark](training/README.md) cho Vietnamese Diacritics Dataset (ngwkhai). Tải bằng KaggleHub, xác nhận giấy phép, kiểm kê schema, LONG-FOLD, chia nhóm tránh trùng, huấn luyện bigram, đối chứng baseline. Chưa tải/huấn luyện dataset thật; mô hình mặc định giữ nguyên.
 
+## LONG-NEURAL (thực nghiệm)
+[Transformer hybrid kế thừa ý tưởng Nguyen Thai Duong (MIT)](training/TRANSFORMER.md): phân loại dấu theo ký tự, giới hạn ứng viên, Bigram fallback. Không tải trọng số gốc; chưa huấn luyện corpus thật.
+
 ## Kiểm thử
 `node --test tests/js.test.js`
 `python tests/test_python.py`
