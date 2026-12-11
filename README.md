@@ -40,6 +40,9 @@ Chưa xuất bản lên registry. Các SDK có mã nguồn; cần xác nhận CI
 ## Ứng dụng
 Chạy CLI: `node examples/cli.mjs "Đất nước Việt Nam"`. Tìm kiếm không dấu: `node examples/search.mjs "dai hoc"`.
 Tìm kiếm không dấu, lập chỉ mục, đối sánh tên, bộ gõ, ETL, NLP và khóa tìm kiếm phụ cho CVNSS4.0. Luôn lưu bản gốc. Không dùng kết quả làm khóa định danh duy nhất hoặc dữ liệu đầu vào thay thế CVNSS4.0.
+## Tối ưu mô hình với Kaggle
+[Pipeline huấn luyện và benchmark](training/README.md) cho Vietnamese Diacritics Dataset (ngwkhai). Tải bằng KaggleHub, xác nhận giấy phép, kiểm kê schema, LONG-FOLD, chia nhóm tránh trùng, huấn luyện bigram, đối chứng baseline. Chưa tải/huấn luyện dataset thật; mô hình mặc định giữ nguyên.
+
 ## Kiểm thử
 `node --test tests/js.test.js`
 `python tests/test_python.py`

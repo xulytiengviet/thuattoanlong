@@ -6,3 +6,7 @@ bin/
 obj/
 *.class
 *.jar
+
+# Local dataset and experimental artifacts
+/data-kaggle/
+/experiments/

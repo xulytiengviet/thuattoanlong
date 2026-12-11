@@ -100,9 +100,32 @@ def _load():
     return _Engine(json.loads(gzip.decompress(data)))
 
 class LongRestorer:
+    def __init__(self):
+        self._custom=None
+
+    @classmethod
+    def from_model(cls,path,*,sha256:str):
+        """Load a locally generated, trusted model with explicit SHA-256."""
+        from pathlib import Path
+        data=Path(path).read_bytes()
+        if hashlib.sha256(data).hexdigest()!=sha256:
+            raise ValueError("Model checksum mismatch")
+        m=json.loads(gzip.decompress(data))
+        if not isinstance(m,dict) or m.get("format")!=1:
+            raise ValueError("Invalid model format")
+        words,counts,bi=m["words"],m["counts"],m["bigrams"]
+        if not words or len(words)!=len(counts) or any(not isinstance(w,str) or not w for w in words) or len(set(words))!=len(words) or any(type(n) is not int or n<1 for n in counts):
+            raise ValueError("Invalid vocabulary")
+        seen=set()
+        for a,b,n in bi:
+            if any(type(v) is not int for v in (a,b,n)) or not (0<=a<len(words) and 0<=b<len(words) and 0<n<=counts[a] and n<=counts[b]) or (a,b) in seen:
+                raise ValueError("Invalid bigram")
+            seen.add((a,b))
+        instance=cls();instance._custom=_Engine(m);return instance
+
     def restore(self,text:str,*,cautious:bool=False)->dict:
         fold(text)
-        return _load().restore(text,cautious)
+        return (self._custom if self._custom is not None else _load()).restore(text,cautious)
 
 def restore(text:str,*,cautious:bool=False)->dict:
     return LongRestorer().restore(text,cautious=cautious)
